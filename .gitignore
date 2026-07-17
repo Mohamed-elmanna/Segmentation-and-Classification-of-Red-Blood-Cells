@@ -1,0 +1,26 @@
+# Data & model artifacts
+data/*
+!data/README.md
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.zip
+*.npy
+*.npz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

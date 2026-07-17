@@ -1,0 +1,27 @@
+# Core deep learning
+tensorflow>=2.12,<2.16
+numpy>=1.23,<2.0
+
+# Image processing / computer vision
+opencv-python>=4.7
+scikit-image>=0.19
+imutils>=0.5.4
+Pillow>=9.0
+
+# Data handling & ML utilities
+pandas>=1.5
+scikit-learn>=1.1
+split-folders>=0.5.1
+tqdm>=4.64
+
+# Plotting
+matplotlib>=3.6
+
+# Misc (used in notebooks)
+requests>=2.28
+
+# NOTE: The classification notebook imports `from scipy import interp`.
+# `scipy.interp` was removed in SciPy 1.4+. Either:
+#   (a) pin scipy<1.4, or
+#   (b) replace `interp(...)` calls with `numpy.interp(...)` (recommended).
+scipy<1.4
