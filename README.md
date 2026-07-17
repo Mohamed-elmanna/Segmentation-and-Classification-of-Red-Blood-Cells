@@ -1,6 +1,6 @@
 # Deep Learning Segmentation and Classification of Red Blood Cells Using a Large Multi-Scanner Dataset
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/YOUR_REPO/blob/main/notebooks/segmentation_unet.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mohamed-elmanna/Segmentation-and-Classification-of-Red-Blood-Cells/blob/main/notebooks/segmentation_unet.ipynb)
 [![arXiv](https://img.shields.io/badge/arXiv-2403.18468-b31b1b.svg)](https://arxiv.org/abs/2403.18468)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -54,10 +54,6 @@ The proposed model achieves an **IoU of 98.03%** for segmentation and an **avera
 | False positive rate (FPR) | 0.11% |
 | IoU | 98.37% |
 
-<p align="center">
-  <img src="figures/segmentation_results_table.png" width="450" alt="U-Net segmentation performance table">
-</p>
-
 ### Classification — model comparison
 
 The proposed EfficientNetB0-based model was benchmarked against ResNet50, Xception, DenseNet121, MobileNetV3 (Small/Large), ConvNeXtTiny, ResNet50V2, and EfficientNetV2B0, comparing test accuracy / F1-score against inference time and model size.
@@ -93,8 +89,8 @@ The **100K-RBC-PathOlogics** dataset (100K+ RBC images, 8 classes, 4 scanners, m
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
+git clone https://github.com/Mohamed-elmanna/Segmentation-and-Classification-of-Red-Blood-Cells.git
+cd Segmentation-and-Classification-of-Red-Blood-Cells
 pip install -r requirements.txt
 ```
 
@@ -105,7 +101,7 @@ If you use this code or dataset, please cite the paper:
 ```bibtex
 @article{elmanna2024rbc,
   title   = {Deep Learning Segmentation and Classification of Red Blood Cells Using a Large Multi-Scanner Dataset},
-  author  = {Elmanna, Mohamed and Elsafty, Ahmed and Ahmed, Yomna and Rushdi, Muhammad and Morsy, Ahmed},
+  author  = {Mohamed Elmanna, Ahmed Elsafty, Yomna Ahmed, Muhammad Rushdi, Ahmed Morsy},
   journal = {arXiv preprint arXiv:2403.18468},
   year    = {2024},
   url     = {https://arxiv.org/abs/2403.18468}
@@ -120,4 +116,4 @@ If you use this code or dataset, please cite the paper:
 
 ## Contact
 
-For questions about the paper or code, please open a GitHub issue, or refer to the corresponding author's contact details on the [arXiv page](https://arxiv.org/abs/2403.18468).
+For questions about the paper or code, please open a GitHub issue.
